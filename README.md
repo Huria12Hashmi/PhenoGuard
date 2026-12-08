@@ -73,8 +73,8 @@ Ligand structures and CIDs are in `data/ligands/`.
 
 If you use this repository or the computational results, please cite:
 
-> [Your Name]. (2026). *PhenoGuard: Computational prioritisation of Aseel date-seed phenolics against S. aureus GyrB for a low-cost first-aid dressing platform* [Computer software / Research repository]. https://github.com/[your-username]/aseel-dressing-platform
-
+> [Horiya Raheel]. (2026). *PhenoGuard: Computational prioritisation of Aseel date-seed phenolics against S. aureus GyrB for a low-cost first-aid dressing platform* [Computer software / Research repository].https://github.com/Huria12Hashmi/PhenoGuard
+> 
 Also cite the primary literature listed in `references.md`, especially Majid et al. (2023) for Aseel phenolic content.
 
 ---
@@ -88,10 +88,10 @@ You are free to use, modify, and build upon this work with attribution.
 
 ## Author & Contact
 
-- **Author:** [Your Full Name]  
-- **Institution:** [Your University], Sindh, Pakistan  
-- **Supervisor / Mentor:** [Name if applicable]  
-- **Purpose:** Undergraduate / postgraduate research project and scholarship applications (Sindh Youth Innovation, national & international scholarships)
+- **Author:** [Horiya Raheel]  
+- **Institution:** [Begum Nusrat Bhutto Women University Sukkur], Sindh, Pakistan  
+ 
+- **Purpose:** Undergraduate research project and scholarship applications (Sindh Youth Innovation, national & international scholarships)
 
 ---
 
