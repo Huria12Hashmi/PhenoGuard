@@ -1,0 +1,7 @@
+Docking: AutoDock Vina 1.2.5 (Linux binary, Google Colab)
+Original screen: PyRx (version: fill in) with AutoDock Vina
+Ligand preparation: RDKit, Meeko, gemmi, scipy
+Receptor preparation (if raw PDB): Open Babel (obabel -xr -h)
+Data handling: numpy, pandas
+Screening: SwissADME (web), BLASTp (web)
+Notebook: Google Colab (Python 3)

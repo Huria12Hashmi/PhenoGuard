@@ -1,0 +1,5 @@
+name,smiles,note
+gallic_neutral,O=C(O)c1cc(O)c(O)c(O)c1,neutral form
+gallic_carboxylate,O=C([O-])c1cc(O)c(O)c(O)c1,dominant form at pH 5.5 to 8 (placeholder pKa)
+catechin_neutral,Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2,"(+)-catechin, 2R,3S"
+catechin_phenolate_sensitivity,Oc1cc(O)c2c(c1)O[C@H](c1ccc([O-])c(O)c1)[C@@H](O)C2,"minor species, sensitivity check only"

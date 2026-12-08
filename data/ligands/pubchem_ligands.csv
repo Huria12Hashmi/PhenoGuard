@@ -1,0 +1,9 @@
+name,pubchem_cid,formula,role,note
+catechin,9064,C15H14O6,docked Aseel compound (lead candidate),"(+)-catechin, 2R,3S"
+quercetin,5280343,C15H10O7,docked compound (not reported in Aseel),
+caffeic acid,689043,C9H8O4,docked Aseel compound,trans (E) form
+novobiocin,54675769,C31H36N2O11,reference ligand for redocking validation,PubChem conformer only; use the crystal ligand from 4URO as the RMSD reference
+gallic acid,[add],C7H6O5,docked Aseel compound,SDF not included yet
+sinapic acid,[add],C11H12O5,docked Aseel compound,CID identity to be confirmed; SDF not included yet
+chlorogenic acid,[add],C16H18O9,docked Aseel compound,SDF not included yet
+p-coumaric acid,[add],C9H8O3,docked Aseel compound,CID identity to be confirmed; SDF not included yet

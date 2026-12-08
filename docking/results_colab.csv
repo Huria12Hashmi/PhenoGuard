@@ -1,0 +1,5 @@
+species,vina_score_kcal_mol,receptor_prep,grid_center,grid_size,exhaustiveness,seed
+gallic_neutral,-5.33,[fill in],[fill in],[fill in],32,42
+gallic_carboxylate,-5.08,[fill in],[fill in],[fill in],32,42
+catechin_neutral,-6.94,[fill in],[fill in],[fill in],32,42
+catechin_phenolate_sensitivity,-6.84,[fill in],[fill in],[fill in],32,42
